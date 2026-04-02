@@ -39,7 +39,7 @@ Required variables in `.env`:
 | `DISCORD_TOKEN` | Your Discord bot token from the [Developer Portal](https://discord.com/developers/applications) |
 | `OLLAMA_API_KEY` | Your Ollama API key (required for cloud models) |
 | `OLLAMA_URL` | Ollama endpoint (default: `https://ollama.com`) |
-| `OLLAMA_MODEL` | Model to use (default: `nemotron-3-nano:30b-cloud`) |
+| `OLLAMA_MODEL` | Model to use (default: `glm-5:cloud`) |
 | `DOCS_URL` | URL to fetch docs from (default: `https://docs.bankr.bot/llms-full.txt`) |
 | `DOCS_REFRESH_HOURS` | How often to re-fetch docs (default: `6`) |
 | `MONITORED_CHANNEL_IDS` | Comma-separated Discord channel IDs to monitor (empty = all) |
